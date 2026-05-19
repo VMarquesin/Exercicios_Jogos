@@ -1,0 +1,22 @@
+### Listar todos os gêneros
+GET http://localhost:3000/generos
+
+###
+
+### Cadastrar gênero
+POST http://localhost:3000/generos
+Content-Type: application/json
+
+{
+    "nome": "RPG"
+}
+
+###
+
+### Cadastrar outro gênero
+POST http://localhost:3000/generos
+Content-Type: application/json
+
+{
+    "nome": "Ação"
+}

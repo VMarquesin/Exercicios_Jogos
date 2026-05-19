@@ -1,0 +1,48 @@
+### Listar todos os jogos
+GET http://localhost:3000/jogos
+
+###
+
+### Buscar jogo por ID
+GET http://localhost:3000/jogos/1
+
+###
+
+### Cadastrar jogo com plataformas
+POST http://localhost:3000/jogos
+Content-Type: application/json
+
+{
+    "titulo": "God of War",
+    "idGenero": 1,
+    "plataformaIds": [1, 3]
+}
+
+###
+
+### Cadastrar jogo sem plataformas
+POST http://localhost:3000/jogos
+Content-Type: application/json
+
+{
+    "titulo": "Halo Infinite",
+    "idGenero": 2,
+    "plataformaIds": [2, 3]
+}
+
+###
+
+### Atualizar jogo (substitui plataformas)
+PUT http://localhost:3000/jogos/1
+Content-Type: application/json
+
+{
+    "titulo": "God of War Ragnarok",
+    "idGenero": 1,
+    "plataformaIds": [1, 2, 3]
+}
+
+###
+
+### Deletar jogo
+DELETE http://localhost:3000/jogos/1

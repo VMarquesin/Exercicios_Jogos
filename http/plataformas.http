@@ -1,0 +1,32 @@
+### Listar todas as plataformas
+GET http://localhost:3000/plataformas
+
+###
+
+### Cadastrar plataforma
+POST http://localhost:3000/plataformas
+Content-Type: application/json
+
+{
+    "nome": "PlayStation 5"
+}
+
+###
+
+### Cadastrar outra plataforma
+POST http://localhost:3000/plataformas
+Content-Type: application/json
+
+{
+    "nome": "Xbox Series X"
+}
+
+###
+
+### Cadastrar mais uma plataforma
+POST http://localhost:3000/plataformas
+Content-Type: application/json
+
+{
+    "nome": "PC"
+}
